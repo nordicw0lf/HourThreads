@@ -189,6 +189,8 @@
     <string name="privacy_intro">HourThreads היא אפליקציית Android חינמית לחלוטין ובקוד פתוח. מדיניות זו מסבירה כיצד האפליקציה מטפלת במידע שלכם.</string>
     <string name="privacy_local_title">המידע שנשמר במכשיר שלכם</string>
     <string name="privacy_local_body">HourThreads שומרת באחסון האפליקציה במכשיר את מקומות העבודה, המשמרות, ההערות, פרטי השכר וההעדפות שבחרתם להזין. המידע משמש במכשיר למעקב אחר שעות עבודה, לחישוב אומדני שכר ולשמירת ההגדרות.</string>
+    <string name="privacy_contract_title">חוזי העסקה</string>
+    <string name="privacy_contract_body">כשאתם מייבאים חוזה העסקה, HourThreads קוראת את קובץ ה־PDF שנבחר ומעבדת את הטקסט כולו במכשיר שלכם. האפליקציה אינה מעלה את הקובץ או את הטקסט שחולץ ממנו ואינה שומרת עותק של המסמך. רק פרטי מקום העבודה שבחרתם לשמור נכללים ברשומות ובגיבויים שתיצרו. אם תבחרו קובץ שמאוחסן בענן, ספק האחסון שבחרתם יספק אותו דרך בורר הקבצים של Android.</string>
     <string name="privacy_tracking_title">מעקב והעברת מידע</string>
     <string name="privacy_tracking_body">HourThreads אינה כוללת טכנולוגיות מעקב, כלי ניתוח שימוש, כלי מעקב לפרסום או דיווחי קריסה מרחוק. האפליקציה עובדת ללא אינטרנט, אינה דורשת חשבון ואינה שולחת מידע עליכם, על המכשיר או על השימוש באפליקציה למפתח או לשרת כלשהו.</string>
     <string name="privacy_backups_title">גיבויים שאתם בוחרים לייצא</string>
@@ -251,4 +253,19 @@
     <string name="recalculate_past_currency">חישוב מחדש יחיל את המטבע %1$s על כל הרשומות שהושלמו, לפי הסכומים שהוזנו.</string>
     <string name="payroll_ils_only">אומדן השכר נטו כולל רק רשומות בשקלים.</string>
     <string name="multiple_currencies">מספר מטבעות</string>
+    <string name="contract_import">ייבוא מחוזה העסקה</string>
+    <string name="contract_choose_pdf">בחירת קובץ PDF</string>
+    <string name="contract_privacy_notice">HourThreads קוראת את קובץ ה־PDF ומעבדת את הטקסט כולו במכשיר זה. האפליקציה אינה מעלה את הקובץ או את הטקסט שחולץ ממנו.</string>
+    <string name="contract_reading">קורא את החוזה…</string>
+    <string name="contract_review_title">בדיקת תנאי החוזה</string>
+    <string name="contract_review_description">בחרו אילו תנאים להעתיק לטופס מקום העבודה. אפשר לערוך אותם לפני השמירה.</string>
+    <string name="contract_source_page">עמוד %1$d</string>
+    <string name="contract_use_selected">העתקת התנאים שנבחרו</string>
+    <string name="contract_currency_required">מטבע הסכומים חייב להתאים למטבע של מקום העבודה. הפרשות עובד זמינות בשקלים בלבד.</string>
+    <string name="contract_choose_travel">אפשר להגדיר החזר אחד למקום עבודה. בחרו בין החזר נסיעות יומי להחזר דלק חודשי.</string>
+    <string name="contract_android_version">ייבוא חוזה דורש Android 15 או עדכון מערכת תואם. אפשר להזין את פרטי מקום העבודה ידנית.</string>
+    <string name="contract_pdf_unreadable">לא ניתן לפתוח את קובץ ה־PDF. נסו קובץ תקין שאינו נעול.</string>
+    <string name="contract_pdf_no_text">אין טקסט קריא בקובץ ה־PDF. בחרו קובץ PDF עם טקסט או הזינו את פרטי מקום העבודה ידנית.</string>
+    <string name="contract_no_terms">לא נמצאו בחוזה תנאים שניתן לייבא. אפשר להזין את פרטי מקום העבודה ידנית.</string>
+    <string name="contract_pdf_too_large">קובץ ה־PDF גדול מדי לייבוא. נסו עותק קטן יותר של החוזה.</string>
 </resources>

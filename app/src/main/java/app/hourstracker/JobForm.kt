@@ -55,6 +55,8 @@ internal fun JobForm(
     firstJob: Boolean = false,
     original: Job? = null,
     hasCompletedEntries: Boolean = false,
+    openContractOnEntry: Boolean = false,
+    onContractOpened: () -> Unit = {},
     onSubmit: (Job, Boolean) -> Unit,
 ) {
     val locale = displayLocale()
@@ -123,6 +125,38 @@ internal fun JobForm(
             PageTitle(stringResource(if (original == null) R.string.add_job else R.string.edit_job), onBack)
         }
 
+        ContractImportAction(
+            currencyCode,
+            enabled = !saving,
+            autoOpen = openContractOnEntry,
+            onOpened = onContractOpened,
+            onApply = { suggestions ->
+                for (suggestion in suggestions) {
+                    val value = suggestion.value
+                    when (suggestion.field) {
+                        ContractField.Employer -> name = value
+                        ContractField.Currency -> currencyCode = value
+                        ContractField.HourlyRate -> rate = value.localizedPayrollValue(locale)
+                        ContractField.UnpaidBreak -> breakInput = value
+                        ContractField.DailyTravel, ContractField.MonthlyFuel -> {
+                            adjustments = adjustments.copy(
+                                travel = value.localizedPayrollValue(locale),
+                                fuelReimbursement = suggestion.field == ContractField.MonthlyFuel,
+                            )
+                            showingPayroll = true
+                        }
+                        ContractField.EmployeePension -> {
+                            pension = value.localizedPayrollValue(locale)
+                            showingPayroll = true
+                        }
+                        ContractField.EmployeeTraining -> {
+                            training = value.localizedPayrollValue(locale)
+                            showingPayroll = true
+                        }
+                    }
+                }
+            },
+        )
         LedgerTextField(
             value = name,
             onValueChange = { name = it },

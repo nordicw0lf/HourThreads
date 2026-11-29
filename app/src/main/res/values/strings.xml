@@ -191,6 +191,8 @@
     <string name="privacy_intro">HourThreads is a completely free and open-source Android app. This policy explains how it handles your information.</string>
     <string name="privacy_local_title">Information stored on your device</string>
     <string name="privacy_local_body">HourThreads saves the jobs, shifts, notes, pay details, and preferences you choose to enter in app storage on your device. It uses these records locally to track work hours, calculate pay estimates, and remember your settings.</string>
+    <string name="privacy_contract_title">Employment contracts</string>
+    <string name="privacy_contract_body">When you import an employment contract, HourThreads reads the selected PDF and processes its text entirely on your device. HourThreads never uploads the PDF or its extracted text and keeps no copy of the document. Only the job details you choose to save become part of your records and any backups you create. If you select a file stored in the cloud, your chosen storage provider supplies it through the Android file picker.</string>
     <string name="privacy_tracking_title">Tracking and data transmission</string>
     <string name="privacy_tracking_body">HourThreads contains no tracking technologies. It uses no analytics, advertising trackers, or remote crash reporting. It works offline, requires no account, and sends no information about you, your device, or your app use to the developer or to any server.</string>
     <string name="privacy_backups_title">Backups you choose to export</string>
@@ -251,4 +253,19 @@
     <string name="recalculate_past_currency">Recalculating will set completed entries to %1$s using the amounts as entered.</string>
     <string name="payroll_ils_only">This take-home pay estimate covers ILS entries only.</string>
     <string name="multiple_currencies">Multiple currencies</string>
+    <string name="contract_import">Import from contract</string>
+    <string name="contract_choose_pdf">Choose PDF</string>
+    <string name="contract_privacy_notice">HourThreads reads the PDF and processes its text entirely on this device. It never uploads the PDF or extracted text.</string>
+    <string name="contract_reading">Reading contract…</string>
+    <string name="contract_review_title">Review contract terms</string>
+    <string name="contract_review_description">Select the terms to copy into the job form. You can edit them before saving.</string>
+    <string name="contract_source_page">Page %1$d</string>
+    <string name="contract_use_selected">Use selected terms</string>
+    <string name="contract_currency_required">Amounts require a matching job currency. Employee contributions require ILS.</string>
+    <string name="contract_choose_travel">This job can use one reimbursement setting. Choose daily travel or monthly fuel.</string>
+    <string name="contract_android_version">Contract import requires Android 15 or a compatible Android system update. You can enter the job details manually.</string>
+    <string name="contract_pdf_unreadable">This PDF could not be opened. Try a readable, unlocked PDF.</string>
+    <string name="contract_pdf_no_text">This PDF has no readable text. Choose a text-based PDF or enter the job details manually.</string>
+    <string name="contract_no_terms">No supported job terms were found. You can enter the job details manually.</string>
+    <string name="contract_pdf_too_large">This PDF is too large to import. Try a smaller copy of the contract.</string>
 </resources>

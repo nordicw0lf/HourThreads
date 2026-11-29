@@ -106,6 +106,7 @@ private fun PrivacyPolicyScreen(onBack: () -> Unit) {
             Column(verticalArrangement = Arrangement.spacedBy(20.dp)) {
                 Text(stringResource(R.string.privacy_intro), style = MaterialTheme.typography.bodyLarge)
                 PrivacySection(R.string.privacy_local_title, R.string.privacy_local_body)
+                PrivacySection(R.string.privacy_contract_title, R.string.privacy_contract_body)
                 PrivacySection(R.string.privacy_tracking_title, R.string.privacy_tracking_body)
                 PrivacySection(R.string.privacy_backups_title, R.string.privacy_backups_body, R.string.privacy_auto_backup_body)
                 PrivacySection(R.string.privacy_control_title, R.string.privacy_control_body)

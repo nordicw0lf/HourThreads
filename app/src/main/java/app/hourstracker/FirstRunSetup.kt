@@ -39,13 +39,18 @@ internal fun FirstRunSetup(
     val locale = displayLocale()
     var currencyCode by rememberSaveable { mutableStateOf(ILS) }
     var addingFirstJob by rememberSaveable { mutableStateOf(false) }
+    var openingContract by rememberSaveable { mutableStateOf(false) }
     var choosingCurrency by rememberSaveable { mutableStateOf(false) }
     val draft = rememberSaveableStateHolder()
 
     BackHandler(enabled = addingFirstJob && !saving) { addingFirstJob = false }
     if (addingFirstJob) {
         draft.SaveableStateProvider("firstJob") {
-            JobForm(currencyCode, saving, { addingFirstJob = false }, firstJob = true) { job, _ ->
+            JobForm(
+                currencyCode, saving, { addingFirstJob = false }, firstJob = true,
+                openContractOnEntry = openingContract,
+                onContractOpened = { openingContract = false },
+            ) { job, _ ->
                 onSubmit(currencyCode, job)
             }
         }
@@ -91,6 +96,10 @@ internal fun FirstRunSetup(
             onClick = { choosingCurrency = true },
         )
         PrimaryAction(stringResource(R.string.start_setup), enabled = !saving) { addingFirstJob = true }
+        SecondaryAction(stringResource(R.string.contract_import), !saving) {
+            openingContract = true
+            addingFirstJob = true
+        }
         SecondaryAction(stringResource(R.string.backup_import), !saving, onImport)
     }
 

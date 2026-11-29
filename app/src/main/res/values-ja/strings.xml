@@ -185,6 +185,8 @@
     <string name="privacy_intro">HourThreadsは完全無料でオープンソースのAndroidアプリです。この方針では、アプリが情報をどのように取り扱うかを説明します。</string>
     <string name="privacy_local_title">端末に保存される情報</string>
     <string name="privacy_local_body">入力した勤務先、勤務記録、メモ、給与情報、設定は端末内のアプリ専用領域に保存されます。これらの情報は労働時間の管理、給与の見積もり、設定の保存のために端末上で使われます。</string>
+    <string name="privacy_contract_title">雇用契約書</string>
+    <string name="privacy_contract_body">雇用契約書をインポートすると、HourThreads は選択した PDF の読み取りとテキストの処理をすべて端末上で行います。PDF や抽出したテキストをアップロードすることはなく、書類のコピーも保持しません。保存を選んだ勤務先の情報のみが記録や作成したバックアップに含まれます。クラウド上のファイルを選択した場合は、そのストレージサービスから Android のファイル選択画面を通じてファイルが提供されます。</string>
     <string name="privacy_tracking_title">追跡とデータ送信</string>
     <string name="privacy_tracking_body">HourThreadsには追跡機能がありません。利用状況の分析、広告トラッカー、遠隔クラッシュ報告は一切使用しません。オフラインで使用でき、アカウントは不要です。利用者、端末、アプリの利用状況に関する情報を開発者やサーバーに送信しません。</string>
     <string name="privacy_backups_title">自分で書き出すバックアップ</string>
@@ -243,4 +245,19 @@
     <string name="recalculate_past_currency">再計算すると、完了済みの記録に入力済みの金額のまま %1$s が適用されます。</string>
     <string name="payroll_ils_only">この手取り額の見積もりには、ILS の記録のみが含まれます。</string>
     <string name="multiple_currencies">複数の通貨</string>
+    <string name="contract_import">雇用契約書からインポート</string>
+    <string name="contract_choose_pdf">PDF を選択</string>
+    <string name="contract_privacy_notice">HourThreads は PDF の読み取りとテキストの処理をすべてこの端末上で行います。PDF や抽出したテキストをアップロードすることはありません。</string>
+    <string name="contract_reading">契約書を読み込み中…</string>
+    <string name="contract_review_title">契約条件を確認</string>
+    <string name="contract_review_description">勤務先フォームに反映する項目を選んでください。保存前に編集できます。</string>
+    <string name="contract_source_page">%1$d ページ</string>
+    <string name="contract_use_selected">選択した条件を反映</string>
+    <string name="contract_currency_required">金額の通貨は勤務先の通貨と一致する必要があります。従業員負担の拠出は ILS のみ対応しています。</string>
+    <string name="contract_choose_travel">勤務先ごとに交通費を1種類設定できます。日ごとの交通費または月ごとの燃料費を選んでください。</string>
+    <string name="contract_android_version">契約書のインポートには Android 15 または対応するシステムアップデートが必要です。勤務先の情報は手動で入力できます。</string>
+    <string name="contract_pdf_unreadable">PDF を開けませんでした。ロックされていない正常な PDF をお試しください。</string>
+    <string name="contract_pdf_no_text">この PDF からテキストを読み取れませんでした。テキスト付きの PDF を選ぶか、勤務先の情報を手動で入力してください。</string>
+    <string name="contract_no_terms">インポートできる契約条件が見つかりませんでした。勤務先の情報は手動で入力できます。</string>
+    <string name="contract_pdf_too_large">この PDF はインポートするには大きすぎます。サイズの小さい契約書をお試しください。</string>
 </resources>
