@@ -9,6 +9,7 @@
     <string name="language_english" translatable="false">English</string>
     <string name="language_hebrew" translatable="false">עברית</string>
     <string name="language_japanese" translatable="false">日本語</string>
+    <string name="language_russian" translatable="false">Русский</string>
     <string name="setup_description">Choose the default currency for new jobs. You can set a different currency for each job.</string>
     <string name="currency">Currency</string>
     <string name="currency_option">%1$s · %2$s</string>

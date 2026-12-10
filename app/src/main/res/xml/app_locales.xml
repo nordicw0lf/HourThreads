@@ -2,4 +2,5 @@
     <locale android:name="en" />
     <locale android:name="iw" />
     <locale android:name="ja" />
+    <locale android:name="ru" />
 </locale-config>

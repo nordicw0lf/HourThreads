@@ -22,11 +22,12 @@ import androidx.compose.ui.unit.dp
 import androidx.core.os.LocaleListCompat
 import java.util.Locale
 
-internal enum class AppLanguage(private val tag: String, @param:StringRes @get:StringRes val label: Int) {
+internal enum class AppLanguage(val tag: String, @param:StringRes @get:StringRes val label: Int) {
     Device("", R.string.device_language),
     English("en", R.string.language_english),
     Hebrew("he", R.string.language_hebrew),
-    Japanese("ja", R.string.language_japanese);
+    Japanese("ja", R.string.language_japanese),
+    Russian("ru", R.string.language_russian);
 
     fun select() {
         restoreAppLanguage(tag)

@@ -17,7 +17,7 @@ HourThreads is a free, open-source Android app for tracking work hours and estim
 - **Keep a record for each job.** Set hourly rates and currencies per job. Record tips, bonuses, per-shift deductions, and travel or fuel reimbursements. When job pay changes, choose whether to apply it to past shifts.
 - **Review your hours and estimated pay.** Filter the shift log by job and date, and see monthly and yearly summaries. Gross pay totals are shown separately by currency. The monthly Israeli payroll breakdown uses 2026 rules for ILS entries and lets you adjust tax credits and include or exclude income tax. Actual take-home pay can differ from the estimate.
 - **Move your data between phones.** Export a JSON backup with jobs, shifts, and app preferences. Restore it during setup or from the Log tab. Schedule daily, weekly, or monthly backups to a folder you choose in Android Files, with optional reminders if saving fails.
-- **Make it yours.** Choose a light, dark, or system theme and customize the accent colors. The interface is available in English, Hebrew, and Japanese.
+- **Make it yours.** Choose a light, dark, or system theme and customize the accent colors. The interface is available in English, Hebrew, Japanese, and Russian.
 
 ## Screenshots
 

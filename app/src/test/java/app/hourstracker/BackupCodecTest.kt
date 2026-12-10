@@ -72,6 +72,14 @@ class BackupCodecTest {
     }
 
     @Test
+    fun russianLocaleRoundTripsFromAppAndSystemSettings() {
+        for (tag in listOf("ru", "ru-RU")) {
+            val russian = backup.copy(settings = backup.settings.copy(languageTags = tag))
+            assertEquals(russian, BackupCodec.decode(BackupCodec.encode(russian)))
+        }
+    }
+
+    @Test
     fun roundTripsIncomeTaxAndWarningPreferences() {
         val settings = backup.settings.copy(includeIncomeTax = false, hideIncomeTaxWarning = true)
         val updated = backup.copy(settings = settings)

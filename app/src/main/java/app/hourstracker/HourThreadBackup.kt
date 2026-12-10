@@ -76,7 +76,7 @@ internal class InvalidBackup : Exception()
 internal object BackupCodec {
     private val json = Json { encodeDefaults = true }
     private val decimal = Regex("[0-9]+(?:\\.[0-9]+)?")
-    private val supportedLanguages = setOf("en", "he", "ja")
+    private val supportedLanguages = AppLanguage.entries.map { it.tag }.toSet() - ""
 
     fun encode(backup: HourThreadBackup): String = json.encodeToString(backup)
 
